@@ -1,5 +1,6 @@
 ---
 layout: forward
-target: https://github.com/jerry-belaston/mediaBrowser/wiki/Test-1
+target: https://example.com
 ---
 
+Hi what's up!
